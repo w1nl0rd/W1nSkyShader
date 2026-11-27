@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "w1nskyshader",
+	"version": "${version}",
+	"name": "W1nSkyShader",
+	"description": "Шейдер на всё небо",
+	"authors": [
+		"w1nlord"
+	],
+	"contact": {
+		"homepage": "https://t.me/w1nlord",
+		"sources": "https://github.com/w1nl0rd/W1nSkyShader/tree/1.21.4",
+		"issues": "https://github.com/w1nl0rd/W1nSkyShader/issues"
+	},
+	"license": "MIT",
+	"entrypoints": {
+		"main": [
+			"ru.w1nlord.w1nskyshader.W1nSkyShader"
+		],
+		"modmenu": [
+			"ru.w1nlord.w1nskyshader.screen.ConfigScreen"
+		]
+	},
+	"mixins": [
+		"w1nskyshader.mixins.json"
+	]
+}

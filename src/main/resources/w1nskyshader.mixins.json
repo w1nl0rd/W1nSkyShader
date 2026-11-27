@@ -1,0 +1,6 @@
+{
+  "package": "ru.w1nlord.w1nskyshader.mixin",
+  "mixins": [
+    "WorldRendererMixin"
+  ]
+}
